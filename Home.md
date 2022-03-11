@@ -1,4 +1,4 @@
-# Home
+# What is this all about?
 All following projects are designed for the eps32 d1 mini module, but can also used withan other arduino interfaces.
 The esp32 has the great advantage of integrated BLE module. So you can read the sensors with any android and iOS Device via PhyPhox. No other Software is needed for using the sensors.
 The great benefit is that they can be used in calssrooms by students very easy.
