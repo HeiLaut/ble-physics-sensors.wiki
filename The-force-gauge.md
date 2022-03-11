@@ -50,6 +50,6 @@ Tweak around the number using the triad to find the correct one.
 
 The last part ist the easiest.
 
-# How to build the case
+# How to build the case?
 
-just download all the 3dp-files and put them togehter as shown below:
+just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them togehter as shown below:
