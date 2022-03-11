@@ -15,3 +15,41 @@ A digital force-gauge can be a handy tool to demonstrate forces to the students 
 - a micro-usb-data-cable
 - hot glue
 
+# Can we start now?
+
+First you have to solder the load cell to the HX711 Amplifier Board and connect ist to the edp32. ALso you have to solder the switch via two short cables to the board. The wiring diagram shows how to do it. 
+
+![wiring diagram](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/load_cell_esp_phyphox/circuit_Steckplatine.png)
+
+When you have connected all properly you can now program the esp32.
+
+It uses some librarys that youll need. Also you have to add the esp32-d1-mini to the arduino board-manager.
+Other sides are describing how this works:
+
+Add esp32: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
+
+You need these librarys:
+- HX711_ADC.h
+- phyphoxBle.h
+- Button.h
+
+When you added the esp and the librarys to the arduino IDE you can download the ino-file from this repository and flash it to the esp32:
+https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/load_cell_esp_phyphox/load_cell_esp_phyphox.ino
+
+For a fast test you can open the serial monitor to see if data is coming in.
+
+If not:
+- be sure you have connected the components to the correct pin
+- be sure you have chosen the esp32 - d1 mini from the board manager
+
+Now you maybe have to tune your load cell to show the correct numbers:
+
+put a known mass on the load cell (must be fixed somewhere) and read out the data via the serial monitor. If it ist the correct number - fine - nothing else to do.
+If not you have to search for the following function in the arduino-code:  `LoadCell.setCalFactor(741.896)`
+Tweak around the number using the triad to find the correct one.
+
+The last part ist the easiest.
+
+# How to build the case
+
+just download all the 3dp-files and put them togehter as shown below:
