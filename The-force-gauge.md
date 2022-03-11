@@ -17,7 +17,7 @@ A digital force-gauge can be a handy tool to demonstrate forces to the students 
 
 # Can we start now?
 
-First you have to solder the load cell to the HX711 Amplifier Board and connect ist to the edp32. ALso you have to solder the switch via two short cables to the board. The wiring diagram shows how to do it. 
+First you have to solder the load cell to the HX711 Amplifier Board and connect ist to the edp32. ALso you have to solder the switch via two short cables to the board. The wiring diagram shows how to do it. (Of course you can choose different I/O ports, then you just have to change the code)
 
 ![wiring diagram](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/load_cell_esp_phyphox/circuit_Steckplatine.png)
 
