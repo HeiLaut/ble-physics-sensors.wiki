@@ -6,10 +6,10 @@ The esp32 has the great advantage of an integrated BLE module. So you can read t
 
 You only have to buy the micro-controllers, the sensors and maybe some screws and cables. 
 
-The esp32 D1 Mini module can be purchased via differenr sellers for under 10€ each. It becomes even cheaper if you order multiple boards.
-The needed Sensors for the different modules are quite cheep too. 
+The esp32 D1 Mini module can be purchased via different sellers for under 10€ each. It becomes even cheaper if you order multiple boards.
+The needed Sensors for the different modules are quite cheep too. All under 10 € each.
 If you have acces to a 3D-Printer you can print the cases for the modules. 
-The costs for a complete module are below 15 € each.
+In sum the costs for a complete module are below 20 € each. (+you have to spend a little time to build the modules and can learn something for free)
 
 # Can i build it?
 
