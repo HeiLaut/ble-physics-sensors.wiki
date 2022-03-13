@@ -53,3 +53,6 @@ The last part ist the easiest.
 # How to build the case?
 
 just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them togehter as shown below:
+
+![assembly_](https://user-images.githubusercontent.com/66202132/158053007-bf1a1edb-82b2-4b2e-8726-53554156a86c.png)
+
