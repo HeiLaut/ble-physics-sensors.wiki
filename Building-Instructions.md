@@ -7,7 +7,8 @@ the programs for the esp32 need some librarys to work with the sensors and phyph
 # 1 Force Gauge
 
 ## What is it?
-![cell](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/force_top.JPG)
+<img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/force_top.JPG" width=50% height=50%>
+
 A digital force-gauge can be a handy tool to demonstrate forces to the students and measure changing forces over a period of time.
 
 ## What do i need?
@@ -64,7 +65,7 @@ Just download all the 3dp-files and send them to a 3d printer or a 3d print serv
 # 2 Ultrasonic Rangefinder
 
 ## What is it?
-![us](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/distance_1.JPG)
+<img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/distance_1.JPG", width=50% height=50%>
 
 A Ultrasonic Sensor, that measures the distance to the sensorbox depending on the time. With this box you can measure the movement of bodies, like an car rolling down a ramp.
 
