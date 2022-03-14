@@ -61,7 +61,7 @@ Just download all the 3dp-files and send them to a 3d printer or a 3d print serv
 
 ![assembly_](https://user-images.githubusercontent.com/66202132/158053007-bf1a1edb-82b2-4b2e-8726-53554156a86c.png)
 
-# 2 Ultrasonic distance measuring device
+# 2 Ultrasonic Rangefinder
 
 ## What is it?
 ![us](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/distance_1.JPG)
