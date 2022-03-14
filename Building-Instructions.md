@@ -65,7 +65,7 @@ Just download all the 3dp-files and send them to a 3d printer or a 3d print serv
 # 2 Ultrasonic Rangefinder
 
 ## What is it?
-<img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/distance_1.JPG", width=50% height=50%>
+<img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/distance_1.JPG" width=50% height=50%>
 
 A Ultrasonic Sensor, that measures the distance to the sensorbox depending on the time. With this box you can measure the movement of bodies, like an car rolling down a ramp.
 
