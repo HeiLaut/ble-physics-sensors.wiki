@@ -1,3 +1,9 @@
+# Preface
+For programming the esp 32, you'll need to add it to the arduino board manger. (https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
+
+the programs for the esp32 need some librarys to work with the sensors and phyphox. All librarys can be found in the library-manager of the arduino ide. 
+
+Add esp32: 
 # 1 Force Gauge
 
 ## What is it?
@@ -26,12 +32,8 @@ First you have to solder the load cell to the HX711 Amplifier Board and connect 
 
 When you have connected all properly you can now program the esp32.
 
-It uses some librarys that youll need. Also you have to add the esp32-d1-mini to the arduino board-manager.
-Other sides are describing how this works:
 
-Add esp32: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
-
-You need these librarys, which can be found in the library-manager of the arduino-ide:
+You need these librarys:
 - HX711_ADC.h
 - phyphoxBle.h
 - Button.h
@@ -82,16 +84,11 @@ A Ultrasonic Sensor, that measures the distance to the sensorbox depending on th
 
 First solder the HC-SR04 and the microswitch to the esp32-d1-mini as shown below:
 
-![frizin_us]{ width: 640px; }(https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/us_distancemeter/circuit_Steckplatine.png)
+![frizin_us](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/us_distancemeter/circuit_Steckplatine.png)
 
 When you have connected all properly you can now program the esp32.
 
-It uses some librarys that youll need. Also you have to add the esp32-d1-mini to the arduino board-manager.
-Other sides are describing how this works:
-
-Add esp32: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
-
-You need these librarys, which can be found in the library-manager of the arduino-ide:
+You need these librarys:
 - phyphoxBle.h
 - NewPing.h
 - Button.h
@@ -108,5 +105,6 @@ If not:
 
 Just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them togehter as shown below:
 
-![asembly_us](https://user-images.githubusercontent.com/66202132/158245200-1e5a0d1f-c923-4f7f-8dfe-cb3ab2fd658e.png)
+![asembly_us](https://user-images.githubusercontent.com/66202132/158245479-04143661-8875-47f5-83cf-a28636afffea.png)
+
 
