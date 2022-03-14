@@ -1,4 +1,4 @@
-# Force Gauge
+# 1 Force Gauge
 
 ## What is it?
 
@@ -31,7 +31,7 @@ Other sides are describing how this works:
 
 Add esp32: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
-You need these librarys:
+You need these librarys, which can be found in the library-manager of the arduino-ide:
 - HX711_ADC.h
 - phyphoxBle.h
 - Button.h
@@ -55,7 +55,56 @@ The last part ist the easiest.
 
 ## How to build the case?
 
-just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them togehter as shown below:
+Just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them togehter as shown below:
 
 ![assembly_](https://user-images.githubusercontent.com/66202132/158053007-bf1a1edb-82b2-4b2e-8726-53554156a86c.png)
+
+# 2 Ultrasonic distance measuring device
+
+## What is it?
+
+A Ultrasonic Sensor, that measures the distance to the sensorbox depending on the time. With this box you can measure the movement of bodies, like an car rolling down a ramp.
+
+## What do i need?
+
+- an esp32 d1 mini
+
+- a Gesponsert HC-SR04 ultrasonic module
+
+- a 6x6mm microswitch
+- 4 1.2x4 screws or hot glue
+- a 3d-printer
+- a soldering iron
+- a micro-usb-data-cable
+- hot glue
+
+## Can we start now?
+
+First solder the HC-SR04 and the microswitch to the esp32-d1-mini as shown below:
+
+![frizin_us](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/us_distancemeter/circuit_Steckplatine.png)
+
+When you have connected all properly you can now program the esp32.
+
+It uses some librarys that youll need. Also you have to add the esp32-d1-mini to the arduino board-manager.
+Other sides are describing how this works:
+
+Add esp32: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
+
+You need these librarys, which can be found in the library-manager of the arduino-ide:
+- phyphoxBle.h
+- NewPing.h
+- Button.h
+- QuickStats.h
+
+
+For a fast test you can open the serial monitor to see if data is coming in.
+
+If not:
+- be sure you have connected the components to the correct pin
+- be sure you have chosen the esp32 - d1 mini from the board manager
+
+## How to build the case?
+
+Just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them togehter as shown below:
 
