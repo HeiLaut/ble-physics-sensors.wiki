@@ -15,4 +15,4 @@ In sum the costs for a complete module are below 20 € each. (+you have to spen
 
 To build and program the devices you need a little understanding of the arduino IDE and some soldering experience. The Software for the esp32-(or other arduino-based)-controller, all 3d-print-files, wiring-diagrams and instructions will be available here in this repository. 
 
-Building instrucions can be found [here](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions)
+Building instrucions can be found [here](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions).
