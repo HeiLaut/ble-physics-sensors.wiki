@@ -70,7 +70,7 @@ A Ultrasonic Sensor, that measures the distance to the sensorbox depending on th
 - an esp32 d1 mini
 
 - a Gesponsert HC-SR04 ultrasonic module
-
+- a m4x20 screw (with knob to turn)
 - a 6x6mm microswitch
 - 4 1.2x4 screws or hot glue
 - a 3d-printer
@@ -82,7 +82,7 @@ A Ultrasonic Sensor, that measures the distance to the sensorbox depending on th
 
 First solder the HC-SR04 and the microswitch to the esp32-d1-mini as shown below:
 
-![frizin_us](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/us_distancemeter/circuit_Steckplatine.png)
+![frizin_us]{ width: 640px; }(https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/us_distancemeter/circuit_Steckplatine.png)
 
 When you have connected all properly you can now program the esp32.
 
@@ -107,4 +107,6 @@ If not:
 ## How to build the case?
 
 Just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them togehter as shown below:
+
+![asembly_us](https://user-images.githubusercontent.com/66202132/158245200-1e5a0d1f-c923-4f7f-8dfe-cb3ab2fd658e.png)
 
