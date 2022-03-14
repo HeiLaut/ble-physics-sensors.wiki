@@ -3,7 +3,7 @@ For programming the esp 32, you'll need to add it to the arduino board manger. (
 
 the programs for the esp32 need some librarys to work with the sensors and phyphox. All librarys can be found in the library-manager of the arduino ide. 
 
-Add esp32: 
+
 # 1 Force Gauge
 
 ## What is it?
