@@ -1,8 +1,10 @@
-# What is it?
+#Force Gauge
+
+## What is it?
 
 A digital force-gauge can be a handy tool to demonstrate forces to the students and measure changing forces over a period of time.
 
-# What do i need?
+## What do i need?
 
 - an esp32 d1 mini
 - a 1 kg load cell and a  HX711 AD module. (Mostly sold together for about 5-10€).
@@ -16,7 +18,7 @@ A digital force-gauge can be a handy tool to demonstrate forces to the students 
 - a micro-usb-data-cable
 - hot glue
 
-# Can we start now?
+## Can we start now?
 
 First you have to solder the load cell to the HX711 Amplifier Board and connect ist to the esp32. ALso you have to solder the switch via two short cables to the board. The wiring diagram shows how to do it. (Of course you can choose different I/O ports, then you just have to change the code)
 
@@ -51,7 +53,7 @@ Tweak around the number using the triad to find the correct one.
 
 The last part ist the easiest.
 
-# How to build the case?
+## How to build the case?
 
 just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them togehter as shown below:
 
