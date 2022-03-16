@@ -3,6 +3,11 @@ For programming the esp 32, you'll need to add it to the arduino board manger. (
 
 the programs for the esp32 need some librarys to work with the sensors and phyphox. All librarys can be found in the library-manager of the arduino ide. 
 
+[Force-Gauge](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#1-force-gauge)
+
+[Ultrasonic-Rangefinder](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#2-ultrasonic-rangefinder)
+
+[Laer-Rangefinder](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#3-tof-rangefinder)
 
 # 1 Force Gauge
 
