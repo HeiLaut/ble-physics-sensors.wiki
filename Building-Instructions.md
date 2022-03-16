@@ -114,3 +114,5 @@ Just download all the 3dp-files and send them to a 3d printer or a 3d print serv
 
 <img src= "https://user-images.githubusercontent.com/66202132/158675700-84bfc163-d763-4342-9737-9fae2596c06f.jpg" width = 50% height = 50%>
 
+Instructions coming soon.
+
