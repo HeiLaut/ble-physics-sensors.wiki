@@ -1,7 +1,7 @@
 # Preface
 For programming the esp 32, you'll need to add it to the Arduino board manager. (https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
 
-the programs for the esp32 need some libraries to work with the sensors and phyphox. All libraries can be found in the library manager of the Arduino ide. 
+the programs for the esp32 need some libraries to work with the sensors and phyphox. All libraries can be found in the library manager of the Arduino IDE. 
 
 [Force-Gauge](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#1-force-gauge)
 
@@ -14,15 +14,15 @@ the programs for the esp32 need some libraries to work with the sensors and phyp
 ## What is it?
 <img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/force_top.JPG" width=50% height=50%>
 
-A digital force-gauge can be a handy tool to demonstrate forces to the students and measure changing forces for a period of time.
+A digital force-gauge can be a handy tool to demonstrate forces to the students and measure changing forces over time.
 
 ## What do I need?
 
 - an esp32 d1 mini
-- a 1 kg load cell and a HX711 AD module. (Mostly sold together for about 5-10€).
+- a 1 kg load cell and an HX711 AD module. (Mostly sold together for about 5-10€).
 - a 6x6mm microswitch
 - two m5x40 screws
-- a m4x20 screw and a 4x40 screw with a hook
+- an m4x20 screw and a 4x40 screw with a hook
 - 4 m2.6 screws
 - 6 short wires
 - a 3d-printer
@@ -32,7 +32,7 @@ A digital force-gauge can be a handy tool to demonstrate forces to the students 
 
 ## Can we start now?
 
-First, you have to solder the load cell to the HX711 Amplifier Board and connect it to the esp32. Also you have to solder the switch via two short cables to the board. The wiring diagram shows how to do it. (Of course, you can choose different I/O ports, then you just have to change the code)
+First, you have to solder the load cell to the HX711 Amplifier Board and connect it to the esp32. Also, you have to solder the switch via two short cables to the board. The wiring diagram shows how to do it. (Of course, you can choose different I/O ports, then you just have to change the code)
 
 ![wiring diagram](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/load_cell_esp_phyphox/circuit_Steckplatine.png)
 
@@ -72,14 +72,14 @@ Just download all the 3dp-files and send them to a 3d printer or a 3d print serv
 ## What is it?
 <img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/distance_1.JPG" width=50% height=50%>
 
-An Ultrasonic Sensor, which can measures the distance to the sensor box depending on the time. With this box you can measure the movement of bodies, like a car rolling down a ramp.
+An Ultrasonic Sensor that measures the distance to the sensor box depending on the time. With this box, you can measure the movement of bodies, like a car rolling down a ramp.
 
 ## What do I need?
 
 - an esp32 d1 mini
 
-- a Gesponsert HC-SR04 ultrasonic module
-- a m4x20 screw (with a knob to turn)
+- an HC-SR04 ultrasonic module
+- an m4x20 screw (with a knob to turn)
 - a 6x6mm microswitch
 - 4 1.2x4 screws or hot glue
 - a 3d-printer
