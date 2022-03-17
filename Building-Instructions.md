@@ -91,7 +91,7 @@ A Ultrasonic Sensor, that measures the distance to the sensorbox depending on th
 
 First solder the HC-SR04 and the microswitch to the esp32-d1-mini as shown below:
 
-<img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/us_distancemeter/circuit_Steckplatine.png" width=50%>
+<img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/us_distancemeter/circuit.png" width=50%>
 
 When you have connected all properly you can now program the esp32.
 
