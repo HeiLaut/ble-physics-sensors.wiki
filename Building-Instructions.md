@@ -123,5 +123,5 @@ Instructions coming soon.
 
 Wiring:
 
-<img src="https://user-images.githubusercontent.com/66202132/158758808-9a2749e0-6b1e-4ca1-88f5-71b5ade1c09e.png" width = 50%>
+<img src="https://user-images.githubusercontent.com/66202132/158758808-9a2749e0-6b1e-4ca1-88f5-71b5ade1c09e.png" width = 70%>
 
