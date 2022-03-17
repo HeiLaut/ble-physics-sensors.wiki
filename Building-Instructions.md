@@ -44,8 +44,8 @@ You need these librarys:
 - phyphoxBle.h
 - Button.h
 
-When you added the esp and the librarys to the arduino IDE you can download the ino-file from this repository and flash it to the esp32:
-https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/load_cell_esp_phyphox/load_cell_esp_phyphox.ino
+When you added the esp and the librarys to the arduino IDE you can download the [ino-file](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/Arduino-files/load_cell_esp_phyphox/load_cell_esp_phyphox.ino) from this repository and flash it to the esp32.
+
 
 For a fast test you can open the serial monitor to see if data is coming in.
 
