@@ -23,4 +23,4 @@ Building instructions can be found [here](https://github.com/HeiLaut/Physics-Ard
 
 [Ultrasonic-Rangefinder](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#2-ultrasonic-rangefinder)
 
-[Laer-Rangefinder](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#3-tof-rangefinder)
+[Laser-Rangefinder](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#3-tof-rangefinder)
