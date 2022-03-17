@@ -7,7 +7,7 @@ the programs for the esp32 need some librarys to work with the sensors and phyph
 
 [Ultrasonic-Rangefinder](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#2-ultrasonic-rangefinder)
 
-[Laer-Rangefinder](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#3-tof-rangefinder)
+[Laser-Rangefinder](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#3-tof-rangefinder)
 
 # 1 Force Gauge
 
