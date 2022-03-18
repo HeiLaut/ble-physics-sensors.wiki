@@ -1,7 +1,7 @@
 # Preface
 For programming the esp 32, you'll need to add it to the Arduino board manager. (https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
 
-the programs for the esp32 need some libraries to work with the sensors and phyphox. All libraries can be found in the library manager of the Arduino IDE. 
+The programs for the esp32 need some libraries to work with the sensors and phyphox. All libraries can be found in the library manager of the Arduino IDE. 
 
 [Force-Gauge](https://github.com/HeiLaut/Physics-Arduino-Sensors/wiki/Building-Instructions#1-force-gauge)
 
