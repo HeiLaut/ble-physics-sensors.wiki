@@ -30,7 +30,7 @@ A digital force-gauge can be a handy tool to demonstrate forces to the students 
 - a micro-USB-data-cable
 - hot glue
 
-## Can we start now?
+## Wiring and Arduino-File
 
 First, you have to solder the load cell to the HX711 Amplifier Board and connect it to the esp32. Also, you have to solder the switch via two short cables to the board. The wiring diagram shows how to do it. (Of course, you can choose different I/O ports, then you just have to change the code)
 
@@ -61,7 +61,7 @@ Tweak around the number using the triad to find the correct one.
 
 The last part is the easiest.
 
-## How to build the case?
+## Case
 
 Just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them together as shown below:
 
@@ -87,7 +87,7 @@ An Ultrasonic Sensor that measures the distance to the sensor box depending on t
 - a micro-USB-data-cable
 - hot glue
 
-## Can we start now?
+## Wiring and Arduino-File
 
 First solder the HC-SR04 and the microswitch to the esp32-d1-mini as shown below:
 
@@ -110,7 +110,7 @@ If not:
 - be sure you have connected the components to the correct pin
 - be sure you have chosen the esp32 - d1 mini from the board manager
 
-## How to build the case?
+## Case
 
 Just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them together as shown below:
 
