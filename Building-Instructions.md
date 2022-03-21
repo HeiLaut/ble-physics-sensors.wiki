@@ -114,7 +114,7 @@ If not:
 
 Just download all the 3dp-files and send them to a 3d printer or a 3d print service and put them together as shown below:
 
-![asembly_us](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/imagesasembly_us.png)
+![asembly_us](https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/assembly_us.png)
 
 
 # 3 ToF-Rangefinder
