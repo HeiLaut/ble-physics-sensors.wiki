@@ -12,7 +12,7 @@ The programs for the esp32 need some libraries to work with the sensors and phyp
 # 1 Force Gauge
 
 ## What is it?
-<img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/Photo.JPG" width=50% height=50%>
+<img src="https://github.com/HeiLaut/Physics-Arduino-Sensors/blob/main/images/Photo.jpg" width=50% height=50%>
 
 A digital force-gauge can be a handy tool to demonstrate forces to the students and measure changing forces over time.
 
