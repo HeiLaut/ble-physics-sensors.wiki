@@ -1,4 +1,4 @@
-**Unfortunately the wiki is completely outdated. I could probably manage to update all the stuff to the new versions of my Sensors.**
+# **Unfortunately the wiki is mostly outdated. I could probably manage to update all the stuff to the new versions of my Sensors.**
 
 # What is this all about?
 All following projects are designed for the eps32 d1 mini module, but can also be used with other Arduino interfaces.
