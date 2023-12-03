@@ -1,3 +1,5 @@
+**Unfortunately the wiki is completely outdated. I could probably manage to update all the stuff to the new versions of my Sensors.**
+
 # What is this all about?
 All following projects are designed for the eps32 d1 mini module, but can also be used with other Arduino interfaces.
 The esp32 has the great advantage of an integrated BLE module. So you can read the sensors with any android and iOS device via PhyPhox (a very cool tool which is provided for free by the RWTH Aachen: https://phyphox.org/de/home-de/). No other Software or external tool is needed for using the sensors. The great benefit is that they can be used in classrooms by students very easily. All they need is one of the sensor boxes (and something to power it up, can also be done by modern smartphones using USB-PD) and their smartphone.
