@@ -1,4 +1,4 @@
 
-[[Bauanleitung - deutsch]]
+[[Bauanleitung deutsch]]
 
-[[buildung instructions - english]]
+[[buildung instructions english]]
