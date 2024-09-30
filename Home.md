@@ -1,9 +1,5 @@
 # Bauanleitungen für die Sensoren
 
-[[Laser-Distanz-Sensor]]
+[[Laser Distance]]
 
-[[Bauanleitung - deutsch]]
-
-[[buildung instructions - english]]
-
-[[Kraftsensor]]
+[[Force]]
