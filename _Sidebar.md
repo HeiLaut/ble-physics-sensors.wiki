@@ -1,7 +1,7 @@
 <ul>
   <li>Top level page
     <ul>
-      <li>[[Laser-Distanz-Sensoe]]</li>
+      <li>[[Laser-Distance]]</li>
       <li>Sub-page two</li>
     </ul>
 </li>
