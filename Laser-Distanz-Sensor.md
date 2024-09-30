@@ -13,4 +13,39 @@
 - [Mini-Schalter](https://www.amazon.de/Gebildet-Kippschalter-Schiebeschalter-Positionen-Verriegelung/dp/B0BTM3WQXN/ref=sr_1_8?dib=eyJ2IjoiMSJ9.o8fOtLDFJc6rfXkTVJqiAXHID53cpLTL1NJZ0U3wXcnhML7wYVpy8rfCTpIevik47VGoIhZSc1obZ0Upz1sYM_e4tw9P9ul4XKGv80EGqpFgB0_Lv_S5zWXnAlw5tSOpdw7lTJW6ww72BEbw2vUG1tl738XlXVvNJgZOxQFHI_Gp01FPjO--x_CuAq63yp0g5UuzCTLGJJqUuqmFmiVULBJvbLxeG5XUZTxKSLgwO3476DikHMHFseWu4Vd3-47elOJhtikZyG6UMWFswsrKkTVREEVMJc-RK0BOtKJhnuc.rKjU0eIo16cL7-1WT28B1yoLDwiIP8LFw5pI22dK40w&dib_tag=se&keywords=schalter+micro+arduino&qid=1727697456&sr=8-8)
 - [Li-Po-Batterie](https://www.berrybase.de/lp-402025-lithium-polymer/lipo-akku-3-7v-150mah-mit-2-pin-jst-stecker)
 
-#
+- [4 2x2.3mm Schrauben](https://www.amazon.de/Selbstschneidende-Kreuzschlitz-Blechschrauben-Kohlenstoffstahl-Holzschrauben/dp/B09NN4FP6X/ref=sr_1_4?dib=eyJ2IjoiMSJ9.lyJsV_C3suvLCSdVEXTOzbxMMdSynJkArHo6PBtIvK3edy-Nn50tqVzMXNk9YMzRbutKNT67kXd4bSAdQ0HSEoARtKBBZeRxfZQv_OMENg_I_0vkRocdYd81Ju1ok5F1AhJxpSJXu4uH2JYF6IaCOcfiSHIaSm6_U-HtEqqZmdJzW2urI0vQI0BDIbF-1qFevcLtprAkhX7C_XKlF0TcqYDJD3dZdEVhIgu55d3YLthAk6-lA3b-ck2r15AmkU3x7PH5w3_iC0dfqGURKYIsEN4-FLAEq7STK8quqkiO0vY.CFWIexGfZtH60EV0mgIcxKigOJvXjjJ5fB_4kvpCz_g&dib_tag=se&keywords=2x2.3+schraube&qid=1727698971&sr=8-4) (Selbstschneidend)
+# Zusammenbau
+
+## Verkabelungsdiagramm
+
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Wiring/vl53l0x.png" alt=wiring width="300"/>
+
+## Schrittfolge
+
+1. Kabel an ToF-Sensor und Schalter anlöten
+
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/Tof-Wiring-Sensor.jpg" alt=wiring width = "300"/>
+
+2. Tasterkabel durch die Deckplatte führen
+
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/button.jpg" alt=taster width = "300"/>
+
+3. Schiebeschalter mit Batterie verbinden (vorher ggf. Anschlussstecker abschneiden, unbedingt einzeln, um einen Kurzschluss zu vermeiden)
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/switch.jpg" alt=batt width="300"/>
+
+4. Anschlussbuchse des LOLIN32 entfernen (Schritt kann auch ausgelassen werden, allerdings erleichtert das Abtrennen, das Anlöten der Batterie): Drähte an der Hinterseite mit Kneifzange durchtrennen und dann Stecker nach vorne wegbiegen
+
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/lolin_detach.jpg" alt=lolin width="300"/>
+
+
+4. Bauteile mit LOLIN32 verbinden (Leider hat der Lolin32 nur einen GND-Anschluss, der Minus-Pol des Batterieanschlusses kann ist auch ein GND)
+
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/tof-connect-mcu.jpg" alt=solder width = "300"/>
+
+5. VL53L0X mit zwei Schrauben an Seitenplatte befestigen und Schiebeschalter an anderer Seite befestigen (danach mit dem Lötkolben den Schalter einschmelzen)
+
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/tof-assamble1.jpg" alt=attach width="300"/>
+
+6. Als letztes den LOLIN32 an das Unterteil schrauben (der breite Sockel an der Unterseite ist an der Anschlusseite des Boards) und alle Bauteile zusammenstecken - fertig
+
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/tof-assembled2.jpg" alt=all width="300"/>
