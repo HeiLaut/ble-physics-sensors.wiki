@@ -1,4 +1,4 @@
 
 [[Bauanleitung deutsch]]
 
-[[buildung instructions english]]
+[[Building Instructions english]]
