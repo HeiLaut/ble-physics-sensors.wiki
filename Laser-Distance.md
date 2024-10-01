@@ -6,7 +6,7 @@
 
 ***
 
-## Bauanleitungen/building isntructions
+## Bauanleitungen/building instructions
 
 [[Bauanleitung ToF deutsch]]
 
