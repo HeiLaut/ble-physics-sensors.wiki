@@ -4,6 +4,12 @@
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/phyphox.jpg" alt = phyphox width = "150" />
 
 
+## Arbeitsblätter/worksheets
+
+[worksheet - damped oscillation](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/worksheets/damped%20oscillation.pdf)
+
+[Arbeitsblatt - Gedamäpfte Schwingung](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/worksheets/Arbeitsblatt%20-%20ged%C3%A4mpfte%20Schwingung.pdf)
+
 ***
 
 ## Bauanleitungen/building instructions
@@ -17,7 +23,3 @@ Ein Sensor, um die Entfernung zu einem Objekt in Abhängigkeit zur Zeit zu ermit
 A sensor to determine the distance to an object as a function of time. Ideal for experiments on kinematics and mechanical vibrations. The speed of light in transparent media can also be determined with the sensor.
 
 ****
-
-## Arbeitsblätter/worksheets
-
-[worksheet - damped oscillation](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/worksheets/damped%20oscillation.pdf)
