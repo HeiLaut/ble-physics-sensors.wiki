@@ -1,12 +1,12 @@
 <ul>
   <li>[[Home]]
     <ul>
-      <li>**[[Laser-Distance]]**</li>
+      <li><b>[[Laser-Distance]]</b></li>
 <ul>
 <li>[[Building Instructions ToF english]]</li>
 <li>[[Bauanleitung ToF deutsch]]</li>
 </ul>
-      <li>[[Force]]</li>
+      <li><b>[[Force]]</b></li>
     </ul>
 </li>
 </ul>
