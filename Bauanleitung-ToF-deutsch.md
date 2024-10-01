@@ -38,7 +38,7 @@
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/lolin_detach.jpg" alt=lolin width="300"/>
 
 
-4. Bauteile mit LOLIN32 verbinden (Leider hat der Lolin32 nur einen GND-Anschluss, der Minus-Pol des Batterieanschlusses kann ist auch ein GND)
+4. Bauteile mit LOLIN32 verbinden (Leider hat der Lolin32 nur einen GND-Anschluss, der Minus-Pol des Batterieanschlusses liegt auch auf GND)
 
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/tof-connect-mcu.jpg" alt=solder width = "300"/>
 
@@ -46,6 +46,6 @@
 
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/tof-assamble1.jpg" alt=attach width="300"/>
 
-6. Als letztes den LOLIN32 an das Unterteil schrauben (der breite Sockel an der Unterseite ist an der Anschlusseite des Boards) und alle Bauteile zusammenstecken - fertig
+6. Als Letztes den LOLIN32 an das Unterteil schrauben (der breite Sockel an der Unterseite ist an der Anschlussseite des Boards) und alle Bauteile zusammenstecken - fertig
 
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/tof-assembled2.jpg" alt=all width="300"/>
