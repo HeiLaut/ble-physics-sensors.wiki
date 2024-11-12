@@ -6,7 +6,5 @@
 <li>[[Building Instructions ToF english]]</li>
 <li>[[Bauanleitung ToF deutsch]]</li>
 </ul>
-      <li><b>[[Force]]</b></li>
-    </ul>
-</li>
+ 
 </ul>
