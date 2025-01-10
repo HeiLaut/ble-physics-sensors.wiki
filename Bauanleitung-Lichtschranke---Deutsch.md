@@ -1,11 +1,11 @@
 # 3D-Druck Teile
 
-<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/ToF-3dprint-parts.jpg" alt="3dp" width="300"/>
+<img src="" alt="3dp" width="300"/>
 
 
 # Bauteile
 
-<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Pictures/bauanleitung/ToF-Parts.jpg" alt="Parts" width="300"/>
+<img src="" alt="Parts" width="300"/>
 
 - [Esp32 Lolin Lite](https://www.amazon.de/AZDelivery-LOLIN32-Bluetooth-kompatibel-Arduino/dp/B086V8X2RM/ref=sr_1_1?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3R1G2TCRRGV3Q&dib=eyJ2IjoiMSJ9.oNJbRfCZ-fu_vozIfxLCtY9qu7DFvaJN5enfB0y6w87pIrrZFjz9K9IF7jQOy53l8CyPN5rkBahlAhXySJ1DvCvjElbSUpSKyELMz6R-fSlkvvR0YEJqjLmfYff9-QPO1bQiu6-spCC1fguYT33vIa4K7XMyZr2NbbmUZ-qyGfxerSTB-noMErUYCIc--2Ex.dFkK0USppelZt4SSFPPzkiD4nzF4Y0sWoRt2Ku4YRiY&dib_tag=se&keywords=lolin32+lite&qid=1727697770&sprefix=lolin32+lit%2Caps%2C143&sr=8-1) (günstiger über Aliexpress, dort auch USB-C-Version erhältlich)
 
@@ -27,7 +27,7 @@
 
 ## Verkabelungsdiagramm
 
-<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Laser%20Distance%20Sensor/Wiring/vl53l0x.png" alt=wiring width="300"/>
+<img src="" alt=wiring width="300"/>
 
 ## Schrittfolge
 
