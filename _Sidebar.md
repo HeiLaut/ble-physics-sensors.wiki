@@ -6,7 +6,7 @@
 <li>[[Building Instructions ToF english]]</li>
 <li>[[Bauanleitung ToF deutsch]]</li>
 </ul>
- <li><b>[[Lichtscranke]]<b></li>
+ <li><b>[[Light Gate]]<b></li>
 <ul>
 <li>[[Building Instructions - English]]</li>
 <li>[[Bauanleitung Lichtschranke - Deutsch]]</li>
