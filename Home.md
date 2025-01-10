@@ -4,5 +4,5 @@ Below you will find the assembly instructions for the sensors as well as some su
 
 [[Laser Distance]]
 
-[[Lichtschranke]]
+[[Light Gate]]
 
