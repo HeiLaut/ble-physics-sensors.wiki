@@ -1,1 +1,1 @@
-[[Bauanleitung Deutsch]]
+[[Bauanleitung Lichtschranke - Deutsch]]
