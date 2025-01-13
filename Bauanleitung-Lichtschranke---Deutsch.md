@@ -53,7 +53,6 @@ Die Anzeige-LED kann nun noch mit dem Sensor verbunden werden. Dazu wird ein Vor
 Der Minus-Pol der LED wird mit GND (Sensor oder Lolin32Lite) verbunden.
 
 
-
 Soll nur eine Einzellichtschranke gebaut werden, kann jetzt das Ganze in das Gehäuse eingebaut werden. 
 
 Für die Doppellichtschranke wird nun noch der RJ45-Adapter angeschlossen.
@@ -61,7 +60,7 @@ Dieser versorgt danach die zweite Lichtschranke mit Strom und empfängt gleichze
 
 Dazu wird der 3V-Anschluss des Lolin32Lite mit dem Anschluss 2 verbunden, GND mit Anschluss 7. Anschluss 3 wird mit dem PIN 16 des Lolin32Lite verbunden. Hier kommt dann das Signal der zweiten Lichtschranke an. Anschluss 6 wird mit PIN 25 verbunden. Dieser dient dazu, dass beim Start des Sensors erkannt wird, dass eine zweite Lichtschranke angeschlossen ist.
 
-<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/parts_connected.jpg" alt="Parts" width="300"/>
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/parts connected.jpg" alt="Parts" width="300"/>
 
 Nun werden die Bauteile an die entsprechenden Stellen im Gehäuse verbaut.
 
@@ -72,4 +71,5 @@ Zunächst wird der Geschwindigkeitssensor genau wie der erste mit den (Leucht-)D
 
 Nun muss nur noch der RJ45-Adapter angeschlossen werden.
 VCC wird mit Anschluss 2 verbunden, der digitale Ausgang mit Anschluss 3 und GND mit Anschluss 6 UND 7 (kann einfach überbrückt werden)
+
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/parts_2nd_lightgate.jpg" alt="Parts" width="300"/>
