@@ -33,13 +33,15 @@ Gehäuse Ober- und Unterseite, Seitenwände mit entsprechenden Aussparungen, Sch
 
 ## Schrittfolge
 
+### Vorbereitung Sensormodul
+
 Zunächst wird der Geschwindigkeitssensor modifiziert. Auf dem Gehäuse ist markiert, auf welcher Seite die Infrarot-LED ist. Dies ist teilweise auch auf der Platine gekennzeichnet.
 Zunächst wird die schwarze Abdeckung mit einer Zange gelöst, sodass die eingebauten LEDs frei liegen. Diese werden mit einer Kneifzange abgetrennt und werden nicht mehr benötigt.
 
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/Speed_Sensor_original.jpg" alt="Parts" width="200"/>
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/Speed_Sensor.jpg" alt="Parts" width="200"/>
 
-Nun werden an die Lötstellen der Infrarot-LED zwei Kabel von ca. 15 cm Länge angelötet (siehe Abbildung). Normalerweise ist der +-Pol beschriftet. Allerdings ist die Beschriftung bei einigen Sensoren fehlerhaft. Also am besten testen, welche Lötstelle die Masse ist.
+Es werden an die Lötstellen der Infrarot-LED zwei Kabel von ca. 15 cm Länge angelötet (siehe Abbildung). Normalerweise ist der +-Pol beschriftet. Allerdings ist die Beschriftung bei einigen Sensoren fehlerhaft. Also am besten testen, welche Lötstelle die Masse ist.
 
 Analog werden die Kabel für den Infrarot-Empfänger angelötet. Bei der Empfänger-Diode ist dir Polarisation genau entgegengesetzt zur LED. Das lange Bein der Diode muss also an den Minus-Pol und das kurze Bein an den Plus-Pol. Normalerweise liegen sich Plus- und Minuspol der Empfänger- und Emitter-Diode genau gegenüber. (Siehe Abbildung)
 
@@ -47,15 +49,18 @@ Analog werden die Kabel für den Infrarot-Empfänger angelötet. Bei der Empfän
 
 An die Enden der Kabel werden entsprechend die Dioden angelötet.
 
-Nun empfiehlt sich ein erster Test, ob der Sensor mit den neuen Dioden funktioniert. Dazu ca. 3.3 V an den Sensor anschließen und testen, ob beim Gegenüberhalten der beiden Dioden der Sensor anspricht. Dies wird in der Regel durch die eingebaute LED angezeigt.
+Es empfiehlt sich ein erster Test, ob der Sensor mit den neuen Dioden funktioniert. Dazu ca. 3.3 V an den Sensor anschließen und testen, ob beim Gegenüberhalten der beiden Dioden der Sensor anspricht. Dies wird in der Regel durch die eingebaute LED angezeigt.
 
-Nun wird der Sensor mit dem Lolin32Lite verbunden. VCC kommt an den 3V-Ausgang, GND an GND und der digitale Ausgang des Sensors an den PIN17.
+### Verbindung mit dem ESP32
+
+Der Sensor wird mit dem Lolin32Lite verbunden. VCC kommt an den 3V-Ausgang, GND an GND und der digitale Ausgang des Sensors an den PIN17.
 
 Die Anzeige-LED kann nun noch mit dem Sensor verbunden werden. Dazu wird ein Vorwiderstand an den Plus-Pol der LED angelötet und dieser dann an den digitalen Ausgang des Sensors.
 Der Minus-Pol der LED wird mit GND (Sensor oder Lolin32Lite) verbunden.
 
-
 Soll nur eine Einzellichtschranke gebaut werden, kann jetzt das Ganze in das Gehäuse eingebaut werden. 
+
+### Anschluss des RJ45-Adapters zur Verbindung einer zweiten Lichtschranke
 
 Für die Doppellichtschranke wird nun noch der RJ45-Adapter angeschlossen.
 Dieser versorgt danach die zweite Lichtschranke mit Strom und empfängt gleichzeitig das Signal.
@@ -68,7 +73,7 @@ Nun werden die Bauteile an die entsprechenden Stellen im Gehäuse verbaut.
 
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/complete_case.jpg" alt="Parts" width="300"/>
 
-Bau der zweiten Lichtschranke.
+### Bau der zweiten Lichtschranke.
 Zunächst wird der Geschwindigkeitssensor genau wie der erste mit den (Leucht-)Dioden modifiziert.
 
 Nun muss nur noch der RJ45-Adapter angeschlossen werden.
