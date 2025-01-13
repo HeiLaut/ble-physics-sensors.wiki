@@ -72,4 +72,5 @@ Zunächst wird der Geschwindigkeitssensor genau wie der erste mit den (Leucht-)D
 Nun muss nur noch der RJ45-Adapter angeschlossen werden.
 VCC wird mit Anschluss 2 verbunden, der digitale Ausgang mit Anschluss 3 und GND mit Anschluss 6 UND 7 (kann einfach überbrückt werden)
 
-<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/parts_2nd_lightgate.jpg" alt="Parts" width="300"/>
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/parts_2nd_lightgate.jpg" alt="Parts" width="300"/> <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/2nd connected.jpg" alt="Parts" width="300"/>
+
