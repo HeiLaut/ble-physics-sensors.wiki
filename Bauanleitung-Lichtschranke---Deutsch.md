@@ -5,7 +5,7 @@
 
 # Bauteile
 
-<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/Parts_overview.jpg" alt="Parts" width="300"/>
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/Parts_overview.jpg" alt="Parts" width="400"/>
 
 - [Esp32 Lolin Lite](https://www.amazon.de/AZDelivery-LOLIN32-Bluetooth-kompatibel-Arduino/dp/B086V8X2RM/ref=sr_1_1?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3R1G2TCRRGV3Q&dib=eyJ2IjoiMSJ9.oNJbRfCZ-fu_vozIfxLCtY9qu7DFvaJN5enfB0y6w87pIrrZFjz9K9IF7jQOy53l8CyPN5rkBahlAhXySJ1DvCvjElbSUpSKyELMz6R-fSlkvvR0YEJqjLmfYff9-QPO1bQiu6-spCC1fguYT33vIa4K7XMyZr2NbbmUZ-qyGfxerSTB-noMErUYCIc--2Ex.dFkK0USppelZt4SSFPPzkiD4nzF4Y0sWoRt2Ku4YRiY&dib_tag=se&keywords=lolin32+lite&qid=1727697770&sprefix=lolin32+lit%2Caps%2C143&sr=8-1) (günstiger über Aliexpress, dort auch USB-C-Version erhältlich)
 
@@ -27,18 +27,21 @@
 
 ## Verkabelungsdiagramm
 
-<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Wiring/LightGate_Dual.png" alt=wiring width="300"/>
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Wiring/LightGate_Dual.png" alt=wiring width="400"/>
 
 ## Schrittfolge
 
 Zunächst wird der Geschwindigkeitssensor modifiziert. Auf dem Gehäuse ist markiert, auf welcher Seite die Infrarot-LED ist. Dies ist teilweise auch auf der Platine gekennzeichnet.
-Zunächst wird die schwarze Abdeckung mit einer Zange gelöst, so dass die eingebauten LEDs frei liegen. Diese werden mit einer Kneifzange abgetrennt und werden nicht mehr benötigt.
+Zunächst wird die schwarze Abdeckung mit einer Zange gelöst, sodass die eingebauten LEDs frei liegen. Diese werden mit einer Kneifzange abgetrennt und werden nicht mehr benötigt.
 
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/Speed_Sensor_original.jpg" alt="Parts" width="200"/>
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/Speed_Sensor.jpg" alt="Parts" width="200"/>
 
 Nun werden an die Lötstellen der Infrarot-LED zwei Kabel von ca. 15 cm Länge angelötet (siehe Abbildung). Normalerweise ist der +-Pol beschriftet. Allerdings ist die Beschriftung bei einigen Sensoren fehlerhaft. Also am besten testen, welche Lötstelle die Masse ist.
 
-
 Analog werden die Kabel für den Infrarot-Empfänger angelötet. Bei der Empfänger-Diode ist dir Polarisation genau entgegengesetzt zur LED. Das lange Bein der Diode muss also an den Minus-Pol und das kurze Bein an den Plus-Pol. Normalerweise liegen sich Plus- und Minuspol der Empfänger- und Emitter-Diode genau gegenüber. (Siehe Abbildung)
+
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/speedsensor_modified.jpg" alt="Parts" width="200"/>
 
 An die Enden der Kabel werden entsprechend die Dioden angelötet.
 
@@ -49,6 +52,8 @@ Nun wird der Sensor mit dem Lolin32Lite verbunden. VCC kommt an den 3V-Ausgang, 
 Die Anzeige-LED kann nun noch mit dem Sensor verbunden werden. Dazu wird ein Vorwiderstand an den Plus-Pol der LED angelötet und dieser dann an den digitalen Ausgang des Sensors.
 Der Minus-Pol der LED wird mit GND (Sensor oder Lolin32Lite) verbunden.
 
+
+
 Soll nur eine Einzellichtschranke gebaut werden, kann jetzt das Ganze in das Gehäuse eingebaut werden. 
 
 Für die Doppellichtschranke wird nun noch der RJ45-Adapter angeschlossen.
@@ -56,12 +61,15 @@ Dieser versorgt danach die zweite Lichtschranke mit Strom und empfängt gleichze
 
 Dazu wird der 3V-Anschluss des Lolin32Lite mit dem Anschluss 2 verbunden, GND mit Anschluss 7. Anschluss 3 wird mit dem PIN 16 des Lolin32Lite verbunden. Hier kommt dann das Signal der zweiten Lichtschranke an. Anschluss 6 wird mit PIN 25 verbunden. Dieser dient dazu, dass beim Start des Sensors erkannt wird, dass eine zweite Lichtschranke angeschlossen ist.
 
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/parts_connected.jpg" alt="Parts" width="300"/>
+
 Nun werden die Bauteile an die entsprechenden Stellen im Gehäuse verbaut.
 
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/complete_case.jpg" alt="Parts" width="300"/>
 
 Bau der zweiten Lichtschranke.
 Zunächst wird der Geschwindigkeitssensor genau wie der erste mit den (Leucht-)Dioden modifiziert.
 
 Nun muss nur noch der RJ45-Adapter angeschlossen werden.
 VCC wird mit Anschluss 2 verbunden, der digitale Ausgang mit Anschluss 3 und GND mit Anschluss 6 UND 7 (kann einfach überbrückt werden)
-
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/parts_2nd_lightgate.jpg" alt="Parts" width="300"/>
