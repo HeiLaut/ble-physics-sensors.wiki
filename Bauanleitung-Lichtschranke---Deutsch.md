@@ -41,7 +41,7 @@ Nun werden an die Lötstellen der Infrarot-LED zwei Kabel von ca. 15 cm Länge a
 
 Analog werden die Kabel für den Infrarot-Empfänger angelötet. Bei der Empfänger-Diode ist dir Polarisation genau entgegengesetzt zur LED. Das lange Bein der Diode muss also an den Minus-Pol und das kurze Bein an den Plus-Pol. Normalerweise liegen sich Plus- und Minuspol der Empfänger- und Emitter-Diode genau gegenüber. (Siehe Abbildung)
 
-<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/speedsensor_modified.jpg" alt="Parts" width="200"/>
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/speedsensor modified.jpg" alt="Parts" width="200"/>
 
 An die Enden der Kabel werden entsprechend die Dioden angelötet.
 
