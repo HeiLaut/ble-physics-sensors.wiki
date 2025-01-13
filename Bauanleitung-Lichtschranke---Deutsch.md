@@ -1,6 +1,8 @@
 # 3D-Druck Teile
 
-<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/3dp.jpg" alt="3dp" width="300"/>
+<img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/3dp.jpg" alt="3dp" width="400"/>
+
+Gehäuse Ober- und Unterseite, Seitenwände mit entsprechenden Aussparungen, Schraube zur Fixierung der Lichtschranke an einer 10 mm Stange, kurze Gewindestange zur seitlichen Befestigung der Lichtschranke
 
 
 # Bauteile
