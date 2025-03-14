@@ -1,3 +1,3 @@
-[[Building Instructions]]
+[[Building Instructions Light Gate]]
 
 [[Bauanleitung Lichtschranke]]
