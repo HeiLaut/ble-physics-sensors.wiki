@@ -1,3 +1,3 @@
-[[Building Instructions - English]]
+[[Building Instructions]]
 
-[[Bauanleitung Lichtschranke - Deutsch]]
+[[Bauanleitung Lichtschranke]]
