@@ -6,11 +6,12 @@ Materialien:
 - [Mini Switch](https://www.amazon.de/Gebildet-Kippschalter-Schiebeschalter-Positionen-Verriegelung/dp/B0BTM3WQXN/ref=sr_1_8?dib=eyJ2IjoiMSJ9.o8fOtLDFJc6rfXkTVJqiAXHID53cpLTL1NJZ0U3wXcnhML7wYVpy8rfCTpIevik47VGoIhZSc1obZ0Upz1sYM_e4tw9P9ul4XKGv80EGqpFgB0_Lv_S5zWXnAlw5tSOpdw7lTJW6ww72BEbw2vUG1tl738XlXVvNJgZOxQFHI_Gp01FPjO--x_CuAq63yp0g5UuzCTLGJJqUuqmFmiVULBJvbLxeG5XUZTxKSLgwO3476DikHMHFseWu4Vd3-47elOJhtikZyG6UMWFswsrKkTVREEVMJc-RK0BOtKJhnuc.rKjU0eIo16cL7-1WT28B1yoLDwiIP8LFw5pI22dK40w&dib_tag=se&keywords=schalter+micro+arduino&qid=1727697456&sr=8-8)
 - [Li-Po Battery](https://www.berrybase.de/lp-402025-lithium-polymer/lipo-akku-3-7v-150mah-mit-2-pin-jst-stecker)
 - [2 2x2.3mm Screws](https://www.amazon.de/Selbstschneidende-Kreuzschlitz-Blechschrauben-Kohlenstoffstahl-Holzschrauben/dp/B09NN4FP6X/ref=sr_1_4?dib=eyJ2IjoiMSJ9.lyJsV_C3suvLCSdVEXTOzbxMMdSynJkArHo6PBtIvK3edy-Nn50tqVzMXNk9YMzRbutKNT67kXd4bSAdQ0HSEoARtKBBZeRxfZQv_OMENg_I_0vkRocdYd81Ju1ok5F1AhJxpSJXu4uH2JYF6IaCOcfiSHIaSm6_U-HtEqqZmdJzW2urI0vQI0BDIbF-1qFevcLtprAkhX7C_XKlF0TcqYDJD3dZdEVhIgu55d3YLthAk6-lA3b-ck2r15AmkU3x7PH5w3_iC0dfqGURKYIsEN4-FLAEq7STK8quqkiO0vY.CFWIexGfZtH60EV0mgIcxKigOJvXjjJ5fB_4kvpCz_g&dib_tag=se&keywords=2x2.3+schraube&qid=1727698971&sr=8-4) (self-tapping)
+- 2x M5x18 Senkkopfschrauben
+- 2x M4x20 Schrauben (ohne Senkkopf)
+- 2x M4 Muttern
+- 2x M5 Muttern
+- 1x M5 Schraubhaken
 
+3D-Druck Bauteile und Kurzanleitung:
 
-
-2x M5x18 Senkkopfschrauben
-2x M4x20 Schrauben (ohne Senkkopf)
-2x M4 Muttern
-2x M5 Muttern
-1x M5 Schraubhaken
+![parts](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/Pictures/parts.png?raw=true)
