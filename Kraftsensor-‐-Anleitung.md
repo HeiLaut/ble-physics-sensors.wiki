@@ -28,7 +28,7 @@ Dazu das Massestück anhängen und den Anzeigewert notieren.
 
 Im Arduino-Code findet sich der Eintrag des Kalibrierungsfaktors
 ```cpp
-cnst float calFactor = 1025;
+const float calFactor = 1025;
 ```
 
 Über den Dreisatz kann der neue calFactor berechnet werden: _caFactor*angehängte Masse/angezeigte Masse_
