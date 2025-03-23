@@ -6,5 +6,5 @@ Below you will find the assembly instructions for the sensors as well as some su
 
 [[Light Gate]]
 
-[[Kraftsensor]]
+[[Force Sensor]]
 
