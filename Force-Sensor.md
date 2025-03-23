@@ -15,3 +15,12 @@ Materialien:
 [3D-Druck Teile](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/3dp-Files/case_build_plate.stl) und Kurzanleitung:
 
 ![parts](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/Pictures/parts.png?raw=true)
+
+![open](https://github.com/user-attachments/assets/5f3be3a2-564f-43a5-910a-5b803e6a4532)
+
+Nach dem Zusammenbau und wenn alles Funktioniert, muss der Sensor mit einer bekannten Masse kalibriert werden. 
+
+Dazu das Massestück anhängen und den Anzeigewert notieren.
+
+Im Arduino-Code findet sich der eintrag 
+`Ccnst float calFactor = 1025;`
