@@ -14,5 +14,7 @@
 </ul>
  <li><b>[[Force Sensor]]<b></li>
 <ul>
+<li>[[Building Instructions Force Sensor]]</li>
+<li>[[Bauanleitung Kraftsensor]]</li>
 </ul>
 </ul>
