@@ -1,4 +1,4 @@
-Materialien:
+## Materialien:
 
 - [Esp32 Lolin Lite](https://www.amazon.de/AZDelivery-LOLIN32-Bluetooth-kompatibel-Arduino/dp/B086V8X2RM/ref=sr_1_1?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3R1G2TCRRGV3Q&dib=eyJ2IjoiMSJ9.oNJbRfCZ-fu_vozIfxLCtY9qu7DFvaJN5enfB0y6w87pIrrZFjz9K9IF7jQOy53l8CyPN5rkBahlAhXySJ1DvCvjElbSUpSKyELMz6R-fSlkvvR0YEJqjLmfYff9-QPO1bQiu6-spCC1fguYT33vIa4K7XMyZr2NbbmUZ-qyGfxerSTB-noMErUYCIc--2Ex.dFkK0USppelZt4SSFPPzkiD4nzF4Y0sWoRt2Ku4YRiY&dib_tag=se&keywords=lolin32+lite&qid=1727697770&sprefix=lolin32+lit%2Caps%2C143&sr=8-1) (cheaper on Aliexpress, USB-C version also available there)
 - [1kg load cell with hx711 amplifier](https://www.amazon.de/ARCELI-W%C3%A4gezellen-Gewichtssensor-elektronische-K%C3%BCchenwaage-W%C3%A4gezellen-Gewicht/dp/B07MY35F92/ref=sr_1_5?dib=eyJ2IjoiMSJ9.WaCu8jl_L8RauAd1CL81MnDRP9TE9zc4ITJyynMwaK-IwezDhdfCGKCUl5LbvKue4Gae0r-DyhJ-5UmwIE4YQcRAlvsYaVtEXLhB-3tCkx8-wiN9sKqneyrzGdZVUREqy0rJ07-ZWcqi8cqSI_B3qMg8_S5SlP1iTCKc6av6UCF7kADVh07zJKrpm7g9IEavrzTadn13ml50SAyY58YF9Mj9tO-c8I0BvJdoZyaqNx0u3IIc40Mfwgs71ngOx35reK4Z_vR2-_facSeaIOpRr20CcBkEjmk4eiwi14aFVemTiiHHRyPPZB-rZok0OFOdVZqvOLI9MwFzdYbyHqRHPLQnV-TxD7VEGni4cjUBvZi37dRvE0D-az9Hyji4HiPq2dVqwfrpLmLy7kzKhgRFfG1O4AzirKB_7NY-yP-PC17OmDNnDqJh4EdEN9llhHLc.YpI5pJjy6SC2a4muDhHLABKZbvRP4fMNaIG2yqIO-qg&dib_tag=se&keywords=load+cell+1kg&qid=1742743045&sr=8-5)
@@ -12,13 +12,17 @@ Materialien:
 - 2x M5 Muttern
 - 1x M5 Schraubhaken
 
+##Aufbau
+
 [3D-Druck Teile](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/3dp-Files/case_build_plate.stl) und Kurzanleitung:
 
 ![parts](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/Pictures/parts.png?raw=true)
 
 ![open](https://github.com/user-attachments/assets/5f3be3a2-564f-43a5-910a-5b803e6a4532)
 
-Nach dem Zusammenbau und wenn alles Funktioniert, muss der Sensor mit einer bekannten Masse kalibriert werden. 
+## Kalibrierung der Wägezelle
+
+Nach dem Zusammenbau und wenn alles funktioniert, muss der Sensor mit einer bekannten Masse kalibriert werden. 
 
 Dazu das Massestück anhängen und den Anzeigewert notieren.
 
