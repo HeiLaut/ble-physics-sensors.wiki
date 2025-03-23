@@ -12,6 +12,6 @@ Materialien:
 - 2x M5 Muttern
 - 1x M5 Schraubhaken
 
-[https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/3dp-Files/case_build_plate.stl](teile) und Kurzanleitung:
+[3D-Druck Teile](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/3dp-Files/case_build_plate.stl) und Kurzanleitung:
 
 ![parts](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/Pictures/parts.png?raw=true)
