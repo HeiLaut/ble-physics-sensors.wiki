@@ -1,3 +1,3 @@
-[[Force Sensor - building instructions]] (english)
+[[Building Instructions Force Sensor]] (english)
 
 [[Bauanleitung Kraftsensor]] (deutsch)
