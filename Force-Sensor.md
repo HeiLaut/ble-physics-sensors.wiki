@@ -1,2 +1,2 @@
 [[Force Sensor - building instructions]] (english)
-[[Kraftsensor - Anleitung]] (deutsch)
+[[Kraftsensor ‐ Anleitung]] (deutsch)
