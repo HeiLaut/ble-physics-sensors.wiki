@@ -22,5 +22,9 @@ Nach dem Zusammenbau und wenn alles Funktioniert, muss der Sensor mit einer beka
 
 Dazu das Massestück anhängen und den Anzeigewert notieren.
 
-Im Arduino-Code findet sich der eintrag 
-`Ccnst float calFactor = 1025;`
+Im Arduino-Code findet sich der Eintrag des Kalibrierungsfaktors
+`cnst float calFactor = 1025;`
+
+Über den Dreisatz kann der neue calFactor berechnet werden: _caFactor*angehängte Masse/angezeigte Masse_
+
+Der zweite Kalibrierungsfaktor im Code ist nur von Bedeutung, wenn man zwei Wägezellen miteinander koppelt und kann hier ignoriert werden.
