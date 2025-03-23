@@ -29,3 +29,9 @@ Attach the weight and note the displayed value.
 In the Arduino code, find the calibration factor entry:  
 ```cpp
 const float calFactor = 1025;
+
+The new calFactor can be calculated using the formula:
+
+calFactor * attached mass / displayed mass
+
+The second calibration factor in the code is only relevant when coupling two load cells and can be ignored here.
