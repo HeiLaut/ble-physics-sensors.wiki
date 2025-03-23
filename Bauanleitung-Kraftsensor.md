@@ -20,6 +20,8 @@
 
 ![open](https://github.com/user-attachments/assets/5f3be3a2-564f-43a5-910a-5b803e6a4532)
 
+![wiring](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/Wiring/Force_Wiring.png?raw=true)
+
 ## Kalibrierung der Wägezelle
 
 Nach dem Zusammenbau und wenn alles funktioniert, muss der Sensor mit einer bekannten Masse kalibriert werden. 
