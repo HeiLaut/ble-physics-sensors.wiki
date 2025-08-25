@@ -14,7 +14,7 @@
 
 ## Assembly
 
-[3D Print Files](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/3dp-Files/case_build_plate.stl) and Quick Guide:  
+[3D Print Files](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/3dp-Files/build_plate.stl) and Quick Guide:  
 
 ![parts](https://github.com/HeiLaut/ble-physics-sensors/blob/main/Force%20Sensor/Pictures/parts.png?raw=true)  
 
