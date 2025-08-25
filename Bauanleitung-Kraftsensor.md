@@ -33,6 +33,6 @@ Im Arduino-Code findet sich der Eintrag des Kalibrierungsfaktors
 const float calFactor = 1025;
 ```
 
-Über den Dreisatz kann der neue calFactor berechnet werden: _caFactor*angehängte Masse/angezeigte Masse_
+Über den Dreisatz kann der neue calFactor berechnet werden: _calFactor*angehängte Masse/angezeigte Masse_
 
 Der zweite Kalibrierungsfaktor im Code ist nur von Bedeutung, wenn man zwei Wägezellen miteinander koppelt und kann hier ignoriert werden.
