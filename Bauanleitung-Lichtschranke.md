@@ -62,7 +62,7 @@ Falls nur eine Lichtschranke gebaut wird, kann das Ganze nun ins Gehäuse eingeb
    - 3V-Anschluss des Lolin32Lite → Anschluss 2  
    - GND → Anschluss 7  
    - Anschluss 3 → PIN 16 (Signal der zweiten Lichtschranke)  
-   - Anschluss 6 → PIN 25 (Erkennung der zweiten Lichtschranke)  
+   - Anschluss 6 → PIN 26 (Erkennung der zweiten Lichtschranke)  
 
 <img src="https://github.com/HeiLaut/ble-physics-sensors/blob/main/Light%20Gate/Pictures/Instructions/parts connected.jpg" alt="Verkabelte Teile" width="300"/>
 
