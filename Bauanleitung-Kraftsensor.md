@@ -24,6 +24,8 @@
 
 ## Kalibrierung der Wägezelle
 
+In der neusten Version kann die Klaibrierung auch direkt in pyhphox geschehen. Die unten genannte Variante funktioniert natürlich dennoch.
+
 Nach dem Zusammenbau und wenn alles funktioniert, muss der Sensor mit einer bekannten Masse kalibriert werden. 
 
 Dazu das Massestück anhängen und den Anzeigewert notieren.
@@ -35,4 +37,4 @@ const float calFactor = 1025;
 
 Über den Dreisatz kann der neue calFactor berechnet werden: _calFactor*angehängte Masse/angezeigte Masse_
 
-Der zweite Kalibrierungsfaktor im Code ist nur von Bedeutung, wenn man zwei Wägezellen miteinander koppelt und kann hier ignoriert werden.
+Der zweite Kalibrierungsfaktor im Code ist nur von Bedeutung, wenn man zwei Wägezellen miteinander koppelt und kann hier ignoriert 
