@@ -24,6 +24,8 @@
 
 ## Load Cell Calibration
 
+In the latest version, calibration can also be performed directly in pyhphox. Of course, the method described below still works.
+
 After assembly, when everything is working, the sensor must be calibrated with a known mass.  
 
 Attach the weight and note the displayed value.  
